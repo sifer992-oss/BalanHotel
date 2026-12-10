@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- PANOUL DE TOTALURI (SUS, COMPACT ȘI CENTRALIZAT) -->
+    <TextView
+        android:id="@+id/tvStats"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#E3F2FD"
+        android:padding="8dp"
+        android:textColor="#1976D2"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:layout_marginBottom="8dp"
+        android:text="Total: 0 | Libere: 0 | Ocupate: 0\nVenit: 0 MDL" />
+    <!-- gravity="center" face textul să fie pe mijloc -->
+
+    <!-- CĂUTAREA -->
+    <EditText
+        android:id="@+id/etSearch"
+        android:hint="Caută după număr sau tip…"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- BUTOANELE DE CĂUTARE -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp">
+        <Button android:id="@+id/btnSearch" android:text="Caută"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+        <Button android:id="@+id/btnReset" android:text="Reset"
+            android:layout_marginStart="8dp"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <!-- TITLURILE COLOANELOR -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:background="#DDDDDD"
+        android:padding="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView android:text="Nr." android:textStyle="bold" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+        <TextView android:text="Tip" android:textStyle="bold" android:layout_width="0dp" android:layout_weight="1.5" android:layout_height="wrap_content" />
+        <TextView android:text="Preț" android:textStyle="bold" android:layout_width="0dp" android:layout_weight="1.5" android:layout_height="wrap_content" />
+        <TextView android:text="Stare" android:textStyle="bold" android:layout_width="0dp" android:layout_weight="1.5" android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <!-- LISTA DE CAMERE -->
+    <ListView
+        android:id="@+id/listView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- BUTONUL DE ADAUGARE (Jos) -->
+    <Button
+        android:id="@+id/btnAddRoom"
+        android:text="+ Adaugă cameră nouă"
+        android:textSize="16sp"
+        android:backgroundTint="#1976D2"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="60dp" />
+</LinearLayout>

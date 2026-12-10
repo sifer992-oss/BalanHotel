@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView android:id="@+id/tvTitle"
+            android:textStyle="bold" android:textSize="20sp"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" />
+
+        <ImageView android:id="@+id/imgIcon"
+            android:layout_gravity="center"
+            android:padding="16dp"
+            android:layout_width="100dp" android:layout_height="100dp"
+            android:src="@android:drawable/ic_menu_view"
+            android:contentDescription="icon tip cameră" />
+
+        <EditText android:id="@+id/etNumber"
+            android:hint="Număr cameră" android:inputType="number"
+            android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <EditText android:id="@+id/etPrice"
+            android:hint="Preț / noapte" android:inputType="numberDecimal"
+            android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <TextView android:text="Tip cameră:"
+            android:layout_marginTop="8dp"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <Spinner android:id="@+id/spType"
+            android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <TextView android:text="Dotări:"
+            android:layout_marginTop="8dp"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <CheckBox android:id="@+id/cbWifi" android:text="WiFi"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <CheckBox android:id="@+id/cbTv" android:text="TV"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <CheckBox android:id="@+id/cbAc" android:text="AC"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+        <TextView android:text="Stare:"
+            android:layout_marginTop="8dp"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <RadioGroup android:id="@+id/rgStatus"
+            android:orientation="horizontal"
+            android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/rbFree" android:text="Liberă" android:checked="true"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/rbBusy" android:text="Ocupată"
+                android:layout_marginStart="16dp"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+        <Switch android:id="@+id/swSmoking" android:text="Fumat permis"
+            android:layout_marginTop="8dp"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" />
+
+        <Button android:id="@+id/btnSave" android:text="Salvează"
+            android:layout_marginTop="16dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <Button android:id="@+id/btnCancel" android:text="Anulează"
+            android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</ScrollView>
